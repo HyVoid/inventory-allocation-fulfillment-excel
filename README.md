@@ -303,7 +303,7 @@ If your multi-location fulfillment workflow connects to inventory reconciliation
 
 - **[MULTI-NODE-INVENTORY-RECONCILIATION](https://github.com/HyVoid/MULTI-NODE-INVENTORY-RECONCILIATION)** — Reconciles inventory records across multiple operating nodes to identify why locations disagree on stock positions.
 - **[inventory-planning-reorder-point-excel](https://github.com/HyVoid/inventory-planning-reorder-point-excel)** — Forecasts replenishment needs by combining demand trends, lead-time risk, purchasing recommendations, and working-capital exposure.
-- **[Retail-and-Maquila-Inventory-Ledger](https://github.com/HyVoid/Retail-and-Maquila-Inventory-Ledger)** — Tracks inventory movement, processing loss, and stock exposure across factories, warehouses, and retail stores.
+- **[Multi-Store-Inventory-Ledger](https://github.com/HyVoid/Multi-Store-Inventory-Ledger)** — Tracks inventory movement, processing loss, and stock exposure across factories, warehouses, and retail stores.
 - **[Cross-Border-DTC-Inventory-Governance-Console](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console)** — Reconstructs true purchasing demand by isolating pre-order obligations and expected returns from raw sales data.
 - **[Universal-3D-Cargo-Loading-Optimization-Simulator](https://github.com/HyVoid/Universal-3D-Cargo-Loading-Optimization-Simulator)** — Simulates 3D cargo loading configurations to improve container space utilization and shipping efficiency.
 
