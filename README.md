@@ -301,7 +301,7 @@ Theseus Workshop turns established business and operational logic into practical
 
 If your multi-location fulfillment workflow connects to inventory reconciliation, reorder-point forecasting, or container loading, these adjacent tools cover related supply chain decisions:
 
-- **[MULTI-NODE-INVENTORY-RECONCILIATION](https://github.com/HyVoid/MULTI-NODE-INVENTORY-RECONCILIATION)** — Reconciles inventory records across multiple operating nodes to identify why locations disagree on stock positions.
+- **[multi-node-inventory-reconciliation-abandonded](https://github.com/HyVoid/multi-node-inventory-reconciliation-abandonded)** — Reconciles inventory records across multiple operating nodes to identify why locations disagree on stock positions.
 - **[inventory-planning-reorder-point-excel](https://github.com/HyVoid/inventory-planning-reorder-point-excel)** — Forecasts replenishment needs by combining demand trends, lead-time risk, purchasing recommendations, and working-capital exposure.
 - **[Multi-Store-Inventory-Ledger](https://github.com/HyVoid/Multi-Store-Inventory-Ledger)** — Tracks inventory movement, processing loss, and stock exposure across factories, warehouses, and retail stores.
 - **[Cross-Border-DTC-Inventory-Governance-Console](https://github.com/HyVoid/Cross-Border-DTC-Inventory-Governance-Console)** — Reconstructs true purchasing demand by isolating pre-order obligations and expected returns from raw sales data.
