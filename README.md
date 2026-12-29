@@ -8,9 +8,9 @@
 
 A **Multi-Location Inventory Allocation, Available-to-Promise (ATP) Calculator, and Order Fulfillment Planning Excel Template (`.xlsx`)** built for supply chain planners, inventory analysts, order management coordinators, and multi-warehouse distributors. It reconciles physical on-hand stock, active commitments and quote reservations, in-transit containers, and open purchase orders (POs) across a 5-tier sourcing hierarchy—evaluating line-level On-Time In-Full (OTIF) delivery feasibility and calculating MOQ- and pack-size-adjusted net procurement requirements inside a single offline workbook.
 
-**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/inventory-allocation-fulfillment-excel/) — Explore a representative multi-warehouse sourcing, ATP, and split-fulfillment workflow in your browser. This browser trial demonstrates the core problem-solving process; it does not include the full 14-worksheet Excel architecture, persistent reservation ledger, bulk ERP CSV/XLSX ingestion, or complete pre-flight audit validation layer.
+**Try the workflow:** [Open the Interactive Browser Trial Experience](https://hyvoid.github.io/inventory-allocation-fulfillment-excel/). Explore a representative multi-warehouse sourcing, ATP, and split-fulfillment workflow in your browser. This browser trial demonstrates the core problem-solving process; it does not include the full 14-worksheet Excel architecture, persistent reservation ledger, bulk ERP CSV/XLSX ingestion, or complete pre-flight audit validation layer.
 
-**Use the Excel workbench:** [Get the Multi-Location Inventory Allocation & Order Fulfillment Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/gxemem?utm_source=github&utm_medium=GitHub%20README) — Run recurring S&OP and DRP cycles locally on your own ERP/WMS exports, maintain persistent stock reservations, and keep auditable fulfillment and purchasing plans offline.
+**Use the Excel workbench:** [Get the Multi-Location Inventory Allocation & Order Fulfillment Excel Workbook (`.xlsx`)](https://theseusworkshop.com/l/gxemem?utm_source=github&utm_medium=GitHub%20README). Run recurring S&OP and DRP cycles locally on your own ERP/WMS exports, maintain persistent stock reservations, and keep auditable fulfillment and purchasing plans offline.
 
 ---
 
@@ -290,12 +290,13 @@ This product is maintained and improved through practical use and user feedback.
 
 ## About Theseus Workshop
 
-**Practical industry frameworks, simplified into everyday Excel tools.**
+**Practical Tools for Clearer Business Decisions.**
 
-Theseus Workshop turns established business and operational logic into practical, lightweight decision tools. Our focus is to make useful analysis accessible through familiar spreadsheets, with clear workflows and without unnecessary software complexity.
+Theseus Workshop turns recurring operational and industry logic into editable, unlocked Excel workbooks and operational guides. We build focused spreadsheet systems for teams and independent operators who need traceable calculations in familiar tools.
 
-- **Get this tool:** [Multi-Location Inventory Allocation & Order Fulfillment Excel Workbook](https://theseusworkshop.com/l/gxemem?utm_source=github&utm_medium=GitHub%20README)
-- **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
+- **Get this workbook:** [View Multi-Location Inventory Allocation & ATP Planner in the Workshop](https://theseusworkshop.com/l/gxemem?utm_source=github&utm_medium=GitHub%20README)
+- **Explore all nine domains on GitHub:** [Business Decision Toolbox](https://github.com/HyVoid/business-decision-toolbox)
+- **Publisher standards and background:** [About Theseus Workshop](https://github.com/HyVoid/HyVoid)
 
 ### Companion Tools
 
@@ -317,14 +318,19 @@ See the repository's [LICENSE](LICENSE) file for the complete license terms. If 
 
 ---
 
-## Stay Connected with Theseus Workshop
+## Keep Thinking with Theseus Workshop
 
-This workbook is part of a wider collection of practical tools for recurring business decisions. **Theseus Workshop** turns established business and industry logic into straightforward Excel tools that everyday operators can use—without unnecessary software complexity.
+Every repository in Theseus Workshop documents the logic behind a recurring operational decision. Pick up where it helps most:
 
-If you would like to hear about new tools, practical workflow ideas, and updates from our work, you are welcome to follow along *(completely optional)*:
+1. **Put this method to work:** [View Multi-Location Inventory Allocation & ATP Planner in the Workshop](https://theseusworkshop.com/l/gxemem?utm_source=github&utm_medium=GitHub%20README) to inspect workbook previews and download the editable Excel workbook.
+2. **Read the logic behind the numbers:** [Explore the Journal](https://blog.theseusworkshop.com/) for operational guides on calculation rules, assumptions, and decision trade-offs.
+3. **Look through other operational domains:** [Browse the Workshop](https://theseusworkshop.com/) to inspect editable workbooks and free starter sheets across nine domains. Buying is optional.
+4. **Follow for the long term:** [Subscribe by email](https://theseusworkshop.com/subscribe) or follow the [RSS feed](https://blog.theseusworkshop.com/feed.xml) for quiet notes on new operational guides, free starter sheets, and domain workbooks.
 
-1. **Browse all toolkits:** [Theseus Workshop](https://theseusworkshop.com)
-2. **Read the Journal:** [learn the magic here](https://blog.theseusworkshop.com/)
-3. **subscribe to our latest updates:** [let's see what's cool next](https://theseusworkshop.com/subscribe)
+---
 
-Thank you again for being part of **Theseus Workshop**. We hope this workbook makes your inventory and fulfillment planning clearer, smoother, and more rewarding.
+**Theseus Workshop**  
+*Stay Curious. Choose Thoughtfully. Deliver Reliably.*
+
+Build the judgment everyday work rarely teaches.  
+**Keep thinking with Theseus Workshop.**
